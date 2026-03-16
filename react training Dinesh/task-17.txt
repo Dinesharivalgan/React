@@ -1,0 +1,75 @@
+1️⃣ Smart Counter (Not a toy)
+
+Requirements
+
++, -, Reset
+
+Disable - when count is 0
+
+Show status text:
+
+Low (0–5)
+
+Medium (6–15)
+
+High (>15)
+
+2.2️⃣ Character Limit Input
+
+Requirements
+
+Input box (max 100 chars)
+
+Live counter: 42 / 100
+
+Text turns 🔴 red after 80 chars
+
+Disable typing after 100
+
+3. Multi-Step Form (Without Libraries)
+
+Steps
+
+Name
+
+Email
+
+Review
+
+Submit
+
+Rules
+
+Next button disabled if input empty
+
+Back button should preserve data
+
+Final screen shows all entered data
+
+
+4.Undo / Redo Counter
+
+State
+
+const [history, setHistory] = useState([0]);
+const [index, setIndex] = useState(0);
+
+
+Features
+
+Increment / Decrement
+
+Undo
+
+Redo
+
+5.Dynamic Form Builder
+
+Requirements
+
+Button: “Add Field”
+
+Each click adds a new input
+
+Store values dynamically
+

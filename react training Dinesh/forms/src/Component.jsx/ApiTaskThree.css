@@ -1,0 +1,20 @@
+.avail{
+    color:red
+}
+.bookNum{
+    color:black;
+
+    font-size: 35px;
+}
+.title{
+    color: rgb(96, 29, 158);
+}
+.author{
+    color: rgb(77, 5, 5);
+}
+.mature{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    background-color: rgb(236, 195, 195);
+    gap: 20px;
+}
